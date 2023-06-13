@@ -12,7 +12,9 @@ Project repository: https://github.com/BaronProsimir/ExcelModulesPoshHandler/
 
 ## EXAMPLES ##
 
-#### Example 1 ( Default use of the Export-ExcelMacrosAll function ) ####
+#### Example 1 ####
+
+*Default use of the Export-ExcelMacrosAll function.*
 
 ```PowerShell
 # Exports content of the VBAProject from the 'TestFile.xlsm' into the current directory hierarchized into folders:
